@@ -3,109 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#131e27">
-  <meta name="description" content="Dead Air at Bellwether Station is a three-player VR co-op game. Work across three rooms to stop a reactor meltdown before time runs out.">
-  <title>Dead Air at Bellwether Station · Team Morguilar</title>
-  <link rel="icon" href="media/kipp.jpg">
-  <link rel="preload" href="type/BarlowCondensed-Black.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="station.css">
-  <script src="station.js" defer></script>
+  <meta name="theme-color" content="#27bef1">
+  <meta name="description" content="Dead Air at Bellwether Station is a three-player VR co-op game. Pass clues between three rooms to stop a reactor meltdown.">
+  <title>Dead Air at Bellwether Station</title>
+  <link rel="icon" type="image/png" href="media/reactor-mark.png">
+  <link rel="preload" href="type/LilitaOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="station.css?v=poster-1">
+  <script src="station.js?v=poster-1" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="shell header-content">
-      <a class="wordmark" href="#top" aria-label="Bellwether Station home">
-        <span class="station-mark" aria-hidden="true"></span> Bellwether Station
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Dead Air at Bellwether Station home">
+        <img src="media/reactor-mark.png" width="32" height="32" alt=""> Dead Air
       </a>
       <nav aria-label="Main navigation">
-        <a href="#roles">The roles</a>
-        <a href="#shifts">The shifts</a>
+        <a href="#crew">Crew</a>
         <a href="#play">How to play</a>
+        <a href="#demo">Demo</a>
       </nav>
     </div>
   </header>
+
   <main id="main">
-    <section class="hero" aria-labelledby="game-title">
-      <div class="shell hero-layout">
+    <section class="hero" aria-labelledby="page-title">
+      <canvas class="spiral" data-spiral aria-hidden="true"></canvas>
+      <div class="shell hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Three-player VR co-op</p>
-          <h1 id="game-title">Dead Air <span>at Bellwether Station</span></h1>
-          <p>Three workers. Three rooms. One failing reactor. Pass clues over the radio and through the glass, then make the repair before time runs out.</p>
-          <a class="button button-primary" href="#play">How to play</a>
-          <a class="text-link" href="#roles">Explore the roles</a>
+          <p class="eyebrow">3-player VR co-op</p>
+          <h1 id="page-title" class="poster-heading">
+            <span class="sr-only">Dead Air at Bellwether Station. </span>Stop the<br>meltdown
+          </h1>
+          <p class="hero-description">Pass clues between three rooms and fix the reactor together before time runs out.</p>
+          <a class="button" href="#play">How to play</a>
         </div>
-        <div class="hero-art">
-          <img src="media/kipp-hero.webp" alt="Bellwether’s illustrated kettle mascot loses its hard hat in a burst of steam." width="816" height="1024" fetchpriority="high">
-        </div>
+        <figure class="poster">
+          <img src="media/dead-air-poster.webp"
+            srcset="media/dead-air-poster-small.webp 640w, media/dead-air-poster.webp 1024w"
+            sizes="(max-width: 720px) min(82vw, 350px), (max-width: 1050px) 37vw, 374px"
+            width="1024" height="1536" fetchpriority="high"
+            alt="Dead Air at Bellwether Station poster. Blindy, Mutey, and Deafy tumble from an orange fireball above the teal reactor facility.">
+        </figure>
       </div>
     </section>
 
-    <section id="roles" class="roles" aria-labelledby="roles-title">
+    <section id="crew" class="crew" aria-labelledby="crew-title">
       <div class="shell">
-        <div class="section-intro">
-          <div>
-            <p class="eyebrow">Player roles</p>
-            <h2 id="roles-title">Pick your station</h2>
-          </div>
-          <p>The same emergency looks different from each room. See what each player can see, and what they need from the others.</p>
-        </div>
-        <div class="role-tabs" role="tablist" aria-label="Player stations" hidden>
-          <button id="tab-blindy" role="tab" aria-controls="role-blindy" type="button">Blindy <span>Reactor</span></button>
-          <button id="tab-mutey" role="tab" aria-controls="role-mutey" type="button">Mutey <span>Procedures</span></button>
-          <button id="tab-deafy" role="tab" aria-controls="role-deafy" type="button">Deafy <span>Security</span></button>
-        </div>
-        <article id="role-blindy" class="role-panel" data-role>
-          <img src="media/reactor-floor.webp" alt="The central reactor vessel and repair stations as seen in Blindy’s grayscale view." width="1200" height="750" loading="lazy">
-          <div class="role-copy">
-            <p class="eyebrow">Reactor chamber</p>
-            <h3>Blindy</h3>
-            <p>Count the relay lamp’s flashes in grayscale and radio them to Mutey. Deafy calls out which part to grab and where to turn.</p>
-            <p>Fit the coupling, turn the valves, and lock the coolant loop.</p>
-          </div>
-        </article>
-        <article id="role-mutey" class="role-panel" data-role>
-          <img src="media/procedure-room.webp" alt="A field manual lies open at Mutey’s workbench, behind three colored sample couplings." width="1200" height="750" loading="lazy">
-          <div class="role-copy">
-            <p class="eyebrow">Procedure room</p>
-            <h3>Mutey</h3>
-            <p>Match the relay’s color and flash count in the field manual. Use sample parts, gestures, and a stick of chalk that wears down as you draw.</p>
-            <p>Show Deafy what you found through the observation window, or call Blindy on the walkie-talkie.</p>
-          </div>
-        </article>
-        <article id="role-deafy" class="role-panel" data-role>
-          <img src="media/security-booth.webp" alt="Three monitors in Deafy’s booth, with the center close-up showing the flashing relay lamp." width="1200" height="750" loading="lazy">
-          <div class="role-copy">
-            <p class="eyebrow">Security booth</p>
-            <h3>Deafy</h3>
-            <p>Switch between reactor cameras to read the lamp’s color and find the right valve. Check on Mutey through the window with your spyglass.</p>
-            <p>Hold the PA button to guide the crew. If the booth loses power, grab the flashlight and start cranking.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="shifts" class="shifts" aria-labelledby="shifts-title">
-      <div class="shell">
-        <div class="section-intro">
-          <div>
-            <p class="eyebrow">Difficulty</p>
-            <h2 id="shifts-title">Three shifts</h2>
-          </div>
-          <p>Learn the relay, tackle a two-person repair, then keep the crew together through a blackout. Equipment positions and clues change between rounds.</p>
-        </div>
-        <div class="shift-grid">
-          <article class="shift">
-            <img src="media/relay-lamp.webp" alt="The relay lamp flashes beside the coolant coupling port." width="780" height="488" loading="lazy">
-            <div class="shift-copy"><p class="eyebrow">Shift 1</p><h3>Coolant repair</h3><p>Decode one flashing lamp, fit the matching coupling, and bring the pressure back to its target.</p></div>
+        <h2 id="crew-title" class="poster-heading">The crew</h2>
+        <div class="crew-grid">
+          <article class="crew-card crew-card--blindy">
+            <img src="media/reactor-floor.webp" alt="Blindy’s grayscale view of the reactor chamber." width="1200" height="750" loading="lazy">
+            <div class="crew-copy"><h3>Blindy</h3><p>Count flashes, fit parts, and turn valves.</p></div>
           </article>
-          <article class="shift">
-            <img src="media/test-ports.webp" alt="A workbench with three labeled bypass sockets, a handheld test plug, and the lock dock." width="780" height="488" loading="lazy">
-            <div class="shift-copy"><p class="eyebrow">Shift 2</p><h3>Auxiliary bypass</h3><p>Test the sockets in order. Blindy holds the plug in the dock while Deafy locks the bypass.</p></div>
+          <article class="crew-card crew-card--mutey">
+            <img src="media/procedure-room.webp" alt="Mutey’s open field manual and sample couplings." width="1200" height="750" loading="lazy">
+            <div class="crew-copy"><h3>Mutey</h3><p>Decode clues and show the crew what to do.</p></div>
           </article>
-          <article class="shift">
-            <img src="media/emergency-lights.webp" alt="Mutey’s workbench during the blackout, with the field manual lit by emergency lighting." width="780" height="488" loading="lazy">
-            <div class="shift-copy"><p class="eyebrow">Shift 3</p><h3>Station blackout</h3><p>Restore the cameras and PA while the other two keep the repair moving on emergency power.</p></div>
+          <article class="crew-card crew-card--deafy">
+            <img src="media/security-booth.webp" alt="The reactor camera feeds from Deafy’s security booth." width="1200" height="750" loading="lazy">
+            <div class="crew-copy"><h3>Deafy</h3><p>Read the cameras and call the next move over the PA.</p></div>
           </article>
         </div>
       </div>
@@ -113,56 +70,49 @@
 
     <section id="play" class="play" aria-labelledby="play-title">
       <div class="shell">
-        <div class="section-intro">
-          <div>
-            <p class="eyebrow">Quest 3 / 3S and Mac</p>
-            <h2 id="play-title">Clock in</h2>
-          </div>
-          <p>Play online from separate devices, or learn all three stations in Solo Rehearsal.</p>
-        </div>
+        <h2 id="play-title" class="poster-heading">How to play</h2>
         <div class="play-grid">
           <div class="play-card">
-            <h3>Set up a crew</h3>
+            <h3>Clock in</h3>
+            <p class="platforms">Quest 3 / 3S and Mac</p>
             <ol>
-              <li>Install the same build on three devices. A Mac can fill any station.</li>
-              <li>In <strong>Multiplayer</strong>, create a room. Your teammates use the same two-digit code to join.</li>
-              <li>Claim three different roles and select <strong>Start Shift</strong>.</li>
+              <li>Install the same build on three devices.</li>
+              <li>Create or join a room with a shared two-digit code.</li>
+              <li>Pick your roles and start the shift.</li>
             </ol>
-            <p class="solo-note"><strong>Trying it alone?</strong> Choose <strong>Solo Rehearsal</strong>. Open Pause and select <strong>Next Role</strong> to switch stations.</p>
-            <a class="button button-primary" href="https://github.com/ugavrclass2026/final-project-Morguilar/releases/tag/v1.1.0">Get the Quest and Mac builds</a>
-            <p class="small-note">Class repository access required.</p>
+            <p>Playing alone? Pick <strong>Solo Rehearsal</strong>.</p>
+            <a class="button" href="https://github.com/ugavrclass2026/final-project-Morguilar/releases/tag/v1.1.0">Get the game</a>
+            <p class="download-note">Class repository access required.</p>
           </div>
           <div class="demo-card" id="demo">
-            <p class="eyebrow">Public demo · University of Georgia</p>
-            <h3>Play with us<br>on December 8</h3>
-            <p class="demo-time"><time datetime="2026-12-08T12:00:00-05:00">Tuesday, noon</time>–<time datetime="2026-12-08T15:00:00-05:00">3 p.m. ET</time></p>
-            <p>Bring two friends or join a crew when you arrive.</p>
-            <a class="text-link" href="demo.ics" download>Add to calendar</a>
+            <p class="eyebrow">Public demo</p>
+            <h3>December 8</h3>
+            <p>University of Georgia<br>Tuesday, noon–3 p.m. ET</p>
+            <a class="button button--cream" href="demo.ics" download>Add to calendar</a>
           </div>
         </div>
       </div>
     </section>
 
     <section class="team" aria-labelledby="team-title">
-      <div class="shell team-layout">
+      <div class="shell team-inner">
         <h2 id="team-title">Team Morguilar</h2>
         <div class="team-grid">
           <article class="person">
-            <img src="media/daniel-aguilar.webp" alt="Daniel Aguilar" width="344" height="344" loading="lazy">
-            <div><h3>Daniel Aguilar</h3><p>A CS and AI student at IE University on exchange at UGA. Daniel came up with the three isolated workers and their radio network.</p></div>
+            <img src="media/daniel-aguilar.webp" alt="" width="344" height="344" loading="lazy">
+            <div><h3>Daniel Aguilar</h3><p>CS and AI student at IE University, on exchange at UGA.</p></div>
           </article>
           <article class="person">
-            <img src="media/olivier-morsink.webp" alt="Olivier Morsink" width="344" height="344" loading="lazy">
-            <div><h3>Olivier Morsink</h3><p>An exchange student from the Netherlands whose VR projects include a PC assembly trainer and a museum guide. Olivier shaped the arcade tone and Quest direction.</p></div>
+            <img src="media/olivier-morsink.webp" alt="" width="344" height="344" loading="lazy">
+            <div><h3>Olivier Morsink</h3><p>Exchange student from the Netherlands who makes hands-on VR experiences.</p></div>
           </article>
         </div>
       </div>
     </section>
   </main>
   <footer class="site-footer">
-    <div class="shell footer-content">
-      <a class="wordmark" href="#top"><span class="station-mark" aria-hidden="true"></span> Bellwether Station</a>
-      <p>University of Georgia · CSCI 4830 · Fall 2026</p>
+    <div class="shell footer-inner">
+      <p>UGA · CSCI 4830 · Fall 2026</p>
       <a href="https://github.com/ugavrclass2026/final-project-Morguilar">Project repository</a>
     </div>
   </footer>
