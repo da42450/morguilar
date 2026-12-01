@@ -1,64 +1,170 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10271f">
-  <meta name="description" content="Meet Morguilar: Daniel Aguilar and Olivier Morsink, two exchange students exploring shared virtual realities at the University of Georgia.">
-  <meta property="og:title" content="Morguilar — Reality, made together.">
-  <meta property="og:description" content="Two perspectives. One shared curiosity. A Virtual Reality final project by Daniel Aguilar and Olivier Morsink.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://da42450.github.io/morguilar/">
-  <link rel="canonical" href="https://da42450.github.io/morguilar/">
-  <title>Morguilar — Reality, made together.</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="morguilar.css">
-  <script src="morguilar.js" defer></script>
+  <meta name="theme-color" content="#131e27">
+  <meta name="description" content="Dead Air at Bellwether Station is a three-player VR co-op game. Work across three rooms to stop a reactor meltdown before time runs out.">
+  <title>Dead Air at Bellwether Station · Team Morguilar</title>
+  <link rel="icon" href="media/kipp.jpg">
+  <link rel="preload" href="type/BarlowCondensed-Black.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="station.css">
+  <script src="station.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Morguilar home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25V7l13 10L29 7v18M3 7l13 19L29 7"/></svg><span>morguilar<span class="brand-period">.</span></span></a>
-    <nav aria-label="Main navigation"><a href="#project">The project</a><a href="#team">The team</a><a class="nav-demo" href="#demo">Meet us at the demo <span aria-hidden="true">↗</span></a></nav>
+    <div class="shell header-content">
+      <a class="wordmark" href="#top" aria-label="Bellwether Station home">
+        <span class="station-mark" aria-hidden="true"></span> Bellwether Station
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#roles">The roles</a>
+        <a href="#shifts">The shifts</a>
+        <a href="#play">How to play</a>
+      </nav>
+    </div>
   </header>
-
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> UGA · VIRTUAL REALITY · FALL 2026</p>
-        <h1 id="hero-title">Reality,<br>made<br><span>together.</span></h1>
-        <p class="hero-description">Two perspectives. One shared curiosity.<br>Exploring what happens when we step into the same virtual world.</p>
-        <a class="button button-lime" href="#team">Meet the makers <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-      </div>
-      <div class="spatial-study">
-        <div class="study-header"><span><span class="tiny-square" aria-hidden="true"></span> SHARED SPACE / 001</span><span>INTERACTIVE SKETCH</span></div>
-        <div class="canvas-wrap"><canvas id="world" role="img" aria-label="An illustrative three-dimensional wireframe world with two connected participants. Move your pointer across the illustration to change the perspective.">An illustrative wireframe world with two connected participants.</canvas><span class="world-label label-one"><i></i>01 / DANIEL</span><span class="world-label label-two"><i></i>02 / OLIVIER</span><div class="coordinate" aria-hidden="true">X&nbsp; 38.24<br>Y&nbsp; 00.00<br>Z&nbsp; 83.42</div></div>
-        <div class="study-footer"><span>Two people. A world of possibilities.</span><button id="motion-toggle" type="button" aria-pressed="false"><span class="pause-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pause motion</span></button></div>
-        <p class="sketch-note">A visual exploration of shared space — not footage of the final application.</p>
-      </div>
-      <div class="hero-index"><span>01 — PROJECT MORGUILAR</span><span>BUILT THROUGH CURIOSITY <span aria-hidden="true">↓</span></span></div>
-    </section>
-
-    <section class="project section-light" id="project" aria-labelledby="project-title">
-      <div class="section-topline"><span class="eyebrow">01 / THE PROJECT</span><span class="small-label">EARLY EXPLORATION</span></div>
-      <div class="project-layout"><h2 id="project-title">A shared world.<br><span>A new possibility.</span></h2><div class="project-copy"><p class="lead">We’re Morguilar, a two-person team developing a VR/MR final project at the University of Georgia.</p><p>We’re bringing our interests in artificial intelligence, games, and hands-on experimentation into the process of creating a shared virtual experience.</p><div class="development-note"><span class="status-dot" aria-hidden="true"></span><div><strong>The concept is taking shape.</strong><p>We’re still choosing our application’s purpose and core interaction. We’ll share the specific experience here once we’ve settled on it.</p></div></div></div></div>
-      <div class="project-facts"><div><span class="fact-label">THE FORMAT</span><strong>Collaborative VR / MR</strong><span>Course project direction</span></div><div><span class="fact-label">THE PLATFORM</span><strong>Meta Quest 3 / 3S</strong><span>Target headsets</span></div><div><span class="fact-label">THE APPROACH</span><strong>Build. Try. Refine.</strong><span>Curiosity into experience</span></div></div>
-    </section>
-
-    <section class="team section-light" id="team" aria-labelledby="team-title">
-      <div class="section-topline"><span class="eyebrow">02 / THE PEOPLE BEHIND IT</span><span class="small-label">MEXICO + THE NETHERLANDS → ATHENS, GA</span></div>
-      <div class="team-heading"><h2 id="team-title">Different journeys.<br>Shared imagination.</h2><p>Two exchange students, brought together by a love of building things and seeing where an idea can go.</p></div>
-      <div class="people">
-        <article class="person"><div class="portrait"><img src="assets/daniel-aguilar.jpg" alt="Daniel Aguilar" width="800" height="800" loading="lazy"><span class="portrait-number">01</span><span class="portrait-origin"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M3 10h14M10 3c4 4 4 10 0 14-4-4-4-10 0-14"/></svg>MEXICO → MADRID → UGA</span></div><div class="person-info"><div class="person-name"><h3>Daniel Aguilar</h3><span class="person-monogram" aria-hidden="true">DA</span></div><p class="person-subtitle">CS & AI · Fourth year · IE University</p><p class="person-bio">Originally from Mexico and studying in Madrid, Daniel is a fourth-year Computer Science and Artificial Intelligence student at IE University, currently on exchange at UGA. His interests come together where AI, virtual reality, and game creation meet.</p><div class="tags" aria-label="Daniel’s interests"><span>Artificial intelligence</span><span>Virtual reality</span><span>Game creation</span></div></div></article>
-        <article class="person"><div class="portrait portrait-olivier"><img src="assets/olivier-morsink.png" alt="Olivier Morsink outdoors by the sea" width="800" height="800" loading="lazy"><span class="portrait-number">02</span><span class="portrait-origin"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M3 10h14M10 3c4 4 4 10 0 14-4-4-4-10 0-14"/></svg>THE NETHERLANDS → UGA</span></div><div class="person-info"><div class="person-name"><h3>Olivier Morsink</h3><a class="social-link" href="https://www.linkedin.com/in/olivier-morsink-4ab66623b/" target="_blank" rel="noopener noreferrer" aria-label="Olivier Morsink on LinkedIn (opens in a new tab)">in <span aria-hidden="true">↗</span></a></div><p class="person-subtitle">Exchange student · The Netherlands</p><p class="person-bio">Olivier is an exchange student from the Netherlands with a passion for artificial intelligence and large language models. He enjoys turning ideas into hands-on projects, and brings the same curiosity to his ambition of becoming a pilot.</p><div class="tags" aria-label="Olivier’s interests"><span>AI & LLMs</span><span>Hands-on projects</span><span>Aviation</span></div></div></article>
+    <section class="hero" aria-labelledby="game-title">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Three-player VR co-op</p>
+          <h1 id="game-title">Dead Air <span>at Bellwether Station</span></h1>
+          <p>Three workers. Three rooms. One failing reactor. Pass clues over the radio and through the glass, then make the repair before time runs out.</p>
+          <a class="button button-primary" href="#play">How to play</a>
+          <a class="text-link" href="#roles">Explore the roles</a>
+        </div>
+        <div class="hero-art">
+          <img src="media/kipp-hero.webp" alt="Bellwether’s illustrated kettle mascot loses its hard hat in a burst of steam." width="816" height="1024" fetchpriority="high">
+        </div>
       </div>
     </section>
 
-    <section class="demo" id="demo" aria-labelledby="demo-title">
-      <div class="demo-content"><p class="eyebrow">03 / FROM IDEA TO EXPERIENCE</p><h2 id="demo-title">See you<br><span>in December.</span></h2><p>Our final project will be part of the course’s public demonstration. Come meet the team and explore what we’ve been building.</p><div class="demo-details"><div><span>WHEN</span><strong>December 8, 2026</strong><p>Tuesday · 12:00–3:00 p.m. ET</p></div><div><span>WHERE</span><strong>University of Georgia</strong><p>Demo location to be announced</p></div></div><a class="button button-lime" href="demo.ics" download="morguilar-demo.ics">Save the date <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v5m8-5v5M4 11h16m-8 3v4m-2-2h4"/></svg></a></div><div class="demo-date" aria-hidden="true"><span>DECEMBER</span><strong>08<span>↗</span></strong><span>2026 / PUBLIC DEMO</span><div class="date-orbit"></div></div>
+    <section id="roles" class="roles" aria-labelledby="roles-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Player roles</p>
+            <h2 id="roles-title">Pick your station</h2>
+          </div>
+          <p>The same emergency looks different from each room. See what each player can see, and what they need from the others.</p>
+        </div>
+        <div class="role-tabs" role="tablist" aria-label="Player stations" hidden>
+          <button id="tab-blindy" role="tab" aria-controls="role-blindy" type="button">Blindy <span>Reactor</span></button>
+          <button id="tab-mutey" role="tab" aria-controls="role-mutey" type="button">Mutey <span>Procedures</span></button>
+          <button id="tab-deafy" role="tab" aria-controls="role-deafy" type="button">Deafy <span>Security</span></button>
+        </div>
+        <article id="role-blindy" class="role-panel" data-role>
+          <img src="media/reactor-floor.webp" alt="The central reactor vessel and repair stations as seen in Blindy’s grayscale view." width="1200" height="750" loading="lazy">
+          <div class="role-copy">
+            <p class="eyebrow">Reactor chamber</p>
+            <h3>Blindy</h3>
+            <p>Count the relay lamp’s flashes in grayscale and radio them to Mutey. Deafy calls out which part to grab and where to turn.</p>
+            <p>Fit the coupling, turn the valves, and lock the coolant loop.</p>
+          </div>
+        </article>
+        <article id="role-mutey" class="role-panel" data-role>
+          <img src="media/procedure-room.webp" alt="A field manual lies open at Mutey’s workbench, behind three colored sample couplings." width="1200" height="750" loading="lazy">
+          <div class="role-copy">
+            <p class="eyebrow">Procedure room</p>
+            <h3>Mutey</h3>
+            <p>Match the relay’s color and flash count in the field manual. Use sample parts, gestures, and a stick of chalk that wears down as you draw.</p>
+            <p>Show Deafy what you found through the observation window, or call Blindy on the walkie-talkie.</p>
+          </div>
+        </article>
+        <article id="role-deafy" class="role-panel" data-role>
+          <img src="media/security-booth.webp" alt="Three monitors in Deafy’s booth, with the center close-up showing the flashing relay lamp." width="1200" height="750" loading="lazy">
+          <div class="role-copy">
+            <p class="eyebrow">Security booth</p>
+            <h3>Deafy</h3>
+            <p>Switch between reactor cameras to read the lamp’s color and find the right valve. Check on Mutey through the window with your spyglass.</p>
+            <p>Hold the PA button to guide the crew. If the booth loses power, grab the flashlight and start cranking.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="shifts" class="shifts" aria-labelledby="shifts-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Difficulty</p>
+            <h2 id="shifts-title">Three shifts</h2>
+          </div>
+          <p>Learn the relay, tackle a two-person repair, then keep the crew together through a blackout. Equipment positions and clues change between rounds.</p>
+        </div>
+        <div class="shift-grid">
+          <article class="shift">
+            <img src="media/relay-lamp.webp" alt="The relay lamp flashes beside the coolant coupling port." width="780" height="488" loading="lazy">
+            <div class="shift-copy"><p class="eyebrow">Shift 1</p><h3>Coolant repair</h3><p>Decode one flashing lamp, fit the matching coupling, and bring the pressure back to its target.</p></div>
+          </article>
+          <article class="shift">
+            <img src="media/test-ports.webp" alt="A workbench with three labeled bypass sockets, a handheld test plug, and the lock dock." width="780" height="488" loading="lazy">
+            <div class="shift-copy"><p class="eyebrow">Shift 2</p><h3>Auxiliary bypass</h3><p>Test the sockets in order. Blindy holds the plug in the dock while Deafy locks the bypass.</p></div>
+          </article>
+          <article class="shift">
+            <img src="media/emergency-lights.webp" alt="Mutey’s workbench during the blackout, with the field manual lit by emergency lighting." width="780" height="488" loading="lazy">
+            <div class="shift-copy"><p class="eyebrow">Shift 3</p><h3>Station blackout</h3><p>Restore the cameras and PA while the other two keep the repair moving on emergency power.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="play" class="play" aria-labelledby="play-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Quest 3 / 3S and Mac</p>
+            <h2 id="play-title">Clock in</h2>
+          </div>
+          <p>Play online from separate devices, or learn all three stations in Solo Rehearsal.</p>
+        </div>
+        <div class="play-grid">
+          <div class="play-card">
+            <h3>Set up a crew</h3>
+            <ol>
+              <li>Install the same build on three devices. A Mac can fill any station.</li>
+              <li>In <strong>Multiplayer</strong>, create a room. Your teammates use the same two-digit code to join.</li>
+              <li>Claim three different roles and select <strong>Start Shift</strong>.</li>
+            </ol>
+            <p class="solo-note"><strong>Trying it alone?</strong> Choose <strong>Solo Rehearsal</strong>. Open Pause and select <strong>Next Role</strong> to switch stations.</p>
+            <a class="button button-primary" href="https://github.com/ugavrclass2026/final-project-Morguilar/releases/tag/v1.1.0">Get the Quest and Mac builds</a>
+            <p class="small-note">Class repository access required.</p>
+          </div>
+          <div class="demo-card" id="demo">
+            <p class="eyebrow">Public demo · University of Georgia</p>
+            <h3>Play with us<br>on December 8</h3>
+            <p class="demo-time"><time datetime="2026-12-08T12:00:00-05:00">Tuesday, noon</time>–<time datetime="2026-12-08T15:00:00-05:00">3 p.m. ET</time></p>
+            <p>Bring two friends or join a crew when you arrive.</p>
+            <a class="text-link" href="demo.ics" download>Add to calendar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" aria-labelledby="team-title">
+      <div class="shell team-layout">
+        <h2 id="team-title">Team Morguilar</h2>
+        <div class="team-grid">
+          <article class="person">
+            <img src="media/daniel-aguilar.webp" alt="Daniel Aguilar" width="344" height="344" loading="lazy">
+            <div><h3>Daniel Aguilar</h3><p>A CS and AI student at IE University on exchange at UGA. Daniel came up with the three isolated workers and their radio network.</p></div>
+          </article>
+          <article class="person">
+            <img src="media/olivier-morsink.webp" alt="Olivier Morsink" width="344" height="344" loading="lazy">
+            <div><h3>Olivier Morsink</h3><p>An exchange student from the Netherlands whose VR projects include a PC assembly trainer and a museum guide. Olivier shaped the arcade tone and Quest direction.</p></div>
+          </article>
+        </div>
+      </div>
     </section>
   </main>
-
-  <footer><a class="brand" href="#" aria-label="Back to top">morguilar<span class="brand-period">.</span></a><p>Daniel Aguilar + Olivier Morsink<br><span>CSCI 4830 / 6830 · University of Georgia · Fall 2026</span></p><a href="https://github.com/ugavrclass2026/final-project-Morguilar" target="_blank" rel="noopener noreferrer">Project repository <span aria-hidden="true">↗</span><span class="sr-only"> (requires repository access; opens in a new tab)</span></a></footer>
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <a class="wordmark" href="#top"><span class="station-mark" aria-hidden="true"></span> Bellwether Station</a>
+      <p>University of Georgia · CSCI 4830 · Fall 2026</p>
+      <a href="https://github.com/ugavrclass2026/final-project-Morguilar">Project repository</a>
+    </div>
+  </footer>
 </body>
 </html>
