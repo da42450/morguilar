@@ -276,3 +276,23 @@ nav a:hover, .site-footer a:hover { text-decoration: underline; text-underline-o
   nav { gap: .65rem; }
   nav a { font-size: .8125rem; }
 }
+
+.trailer {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  background: var(--ink);
+  color: var(--paper);
+}
+.trailer .shell { max-width: 60rem; }
+.trailer h2 { margin-bottom: 1.25rem; font-size: clamp(2.5rem, 5vw, 4rem); }
+.trailer video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #101a29;
+  border: 2px solid var(--cream);
+  border-radius: .75rem;
+}
+.trailer-links { margin-top: .8rem; }
+.trailer a, .trailer :focus-visible { color: var(--cream); outline-color: var(--cream); }
+.demo-scope { margin-top: 1rem; max-width: 43ch; }
